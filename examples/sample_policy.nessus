@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<NessusClientData_v2>
+  <Policy>
+    <policyName>Base_Scan_Template</policyName>
+    <preferences>
+      <ServerPreferences/>
+      <PluginPreferences/>
+      <UserPreferences>
+        <preference>
+          <name>Port range</name>
+          <value>default</value>
+        </preference>
+        <preference>
+          <name>Safe checks</name>
+          <value>yes</value>
+        </preference>
+      </UserPreferences>
+    </preferences>
+    <FamilySelection>
+      <FamilyItem><FamilyName>Windows</FamilyName><Status>enabled</Status></FamilyItem>
+      <FamilyItem><FamilyName>Databases</FamilyName><Status>enabled</Status></FamilyItem>
+      <FamilyItem><FamilyName>Web Servers</FamilyName><Status>enabled</Status></FamilyItem>
+    </FamilySelection>
+  </Policy>
+</NessusClientData_v2>
